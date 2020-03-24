@@ -4,7 +4,7 @@
   
 **develop** - gałąź rozwojowa projektu. Nie wprowadzamy zmian do tej gałęzi bezpośrednio. Dopiero gdy skończymy pracę na własnej gałęzi tworzymy _pull request_, aby zmiany z naszej gałęzi zostały wprowadzone do gałęzi rozwojowej  
   
-**własne gałęzie** - proponuję nazywać je zaczynając od **feature/** lub **bugfix/** np "feature/krotki-opis-zmian". Gałąź tworzymy u siebie w repozytorium lokalnym  
+**własne gałęzie** - Gałęzie na których będziemy pracować, zmiany z tych gałęzi trafią da gałęzi develop. Proponuję nazywać je zaczynając od **feature/** lub **bugfix/** (np. "feature/krotki-opis-zmian"). Gałąź tworzymy u siebie w repozytorium lokalnym, synchronizujemy z repozytorium zdalnym kiedy tylko mamy na to ochotę.  
 
 _PS. nie uda się Wam nic wrzucić bezpośrednio do gałęzi master i develop, są wprowadzone ograniczenia_  
 
