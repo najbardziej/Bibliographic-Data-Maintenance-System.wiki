@@ -8,8 +8,8 @@
 
 _PS. nie uda się Wam nic wrzucić bezpośrednio do gałęzi master i develop, są wprowadzone ograniczenia_  
 
-### Cheat sheet:
-**Tworzenie gałęzi:** 
+### Cheat sheet:  
+**Tworzenie gałęzi:**  
 `git checkout develop` - zmiana aktualnej gałęzi na develop  
 `git pull origin develop` - synchronizacja aktualnej gałęzi (w lokalnym repozytorium) z repozytorium zdalnym   
 `git checkout -b "feature/nazwa-nowej-galezi"` - zmiana aktualnej gałęzi na nową gałąź o podanej nazwie, zachowując pliki z gałęzi poprzedniej (tu - develop)   
