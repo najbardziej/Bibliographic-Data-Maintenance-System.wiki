@@ -5,7 +5,7 @@
   
 **własne gałęzie** - Gałęzie na których będziemy pracować, zmiany z tych gałęzi trafią da gałęzi develop. Proponuję nazywać je zaczynając od **feature/** lub **bugfix/** (np. "feature/krotki-opis-zmian"). Gałąź tworzymy u siebie w repozytorium lokalnym, synchronizujemy z repozytorium zdalnym kiedy tylko mamy na to ochotę.  
 
-_PS. nie uda się Wam nic wrzucić bezpośrednio do gałęzi master i develop, są wprowadzone ograniczenia_  
+_PS. nie uda się Wam nic wrzucić bezpośrednio (bez pull requesta) do gałęzi master i develop, są wprowadzone ograniczenia_  
 
 ### Cheat sheet:  
 **Tworzenie gałęzi:**  
