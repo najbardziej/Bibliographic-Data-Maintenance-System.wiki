@@ -35,6 +35,7 @@ Wcześniej planowałem użyć **Jenkins'a**, jako że to jest najpopularniejsze 
 W firmach często stosuje się metodologię **Scrum**, ale nie sądzę, żeby to był dobry pomysł tutaj, w momencie gdy nie mamy ściśle określonego czasu pracy nad projektem. Wtedy wygląda to tak że dzieli się proces rozwijania aplikacji na tzw. "**sprinty**" - jest to okres czasu ściśle określony, najczęściej trwający od 1 do 4 tygodni (W mojej pracy były 2-tygodniowe sprinty). Każdy sprint ma określone cele, taski które powinny być wykonane w jego czasie. Sprinty planowane są przez osobę na stanowisku **Product Owner**.  
 Proponuję u nas takie podejście że każdy może i trochę będzie takim Product Ownerem. Nie będziemy mieć ściśle określonych ram czasowych, ale proponuję korzystać z **kanban**a (taka tablica z zadaniami, na której widać kto co robi w danym momencie i co jest zaplanowane na najbliższą przyszłość projektu.  
 Dodawanie tasków możliwe jest przez zakładkę **Issues**, a kanban dostępny jest w zakładce **Projects**.
+Taski powinny być jak najmniejszymi zadaniami, które mogą być dobrze zdefiniowane.
 
 ## Przydatne linki:
 [Kurs Git który polecam, po polsku](https://www.youtube.com/watch?v=D6EI7EbEN4Q&list=PLjHmWifVUNMKIGHmaGPVqSD-L6i1Zw-MH)
