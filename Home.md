@@ -13,4 +13,11 @@ _PS. nie uda się Wam nic wrzucić bezpośrednio do gałęzi master i develop, s
 `git pull origin develop` - synchronizacja aktualnej gałęzi (w lokalnym repozytorium) z repozytorium zdalnym   
 `git checkout -b "feature/nazwa-nowej-galezi"` - zmiana aktualnej gałęzi na nową gałąź o podanej nazwie, zachowując pliki z gałęzi poprzedniej (tu - develop)   
   
-## CI/CD
+## CI/CD  
+### Co to jest CI/CD  
+**CI = Contignous Integration** - polega na tym, że zmiany które wprowadzicie w kodzie są automatycznie budowane i wykonywane zostają wszystkie testy jednostkowe (na jakimś zdalnym serwerze). Jeśli zmiany w kodzie które wprowadzicie spowodują, że aplikacja się nie zbuduje lub
+
+Wcześniej planowałem użyć **Jenkins'a**, jako że to jest najpopularniejsze darmowe narzędzie, ale wymagałoby ode mnie postawienia go na jakimś serwerze (a takiego nie posiadam). Dlatego z tym repozytorium zintegrowałem narzędzie **Travis**, które dla projektów open-source jest w pełni darmowe.
+
+## Przydatne linki:
+[Kurs Git który polecam, po polsku](https://www.youtube.com/watch?v=D6EI7EbEN4Q&list=PLjHmWifVUNMKIGHmaGPVqSD-L6i1Zw-MH)
