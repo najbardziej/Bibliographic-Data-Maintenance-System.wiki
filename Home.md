@@ -17,10 +17,10 @@ _PS2. Dla ułatwienia ustawiam gałąź develop jako gałąź domyślną, jeśli
 `git checkout -b "feature/nazwa-nowej-galezi"` - zmiana aktualnej gałęzi na nową gałąź o podanej nazwie, zachowując pliki z gałęzi poprzedniej (tu - develop)   
 
 **Merge'owanie zmian:**  
-Gdy już macie wprowadzone zmiany które chcecie wprowadzić z własnego brancha do gałęzi develop to:
-`git pull origin develop` - pobranie zmian wprowadzonych gałęzi develop (zmusi do ewentualnego rozwiązania konfliktów)
-`git push origin moja-nazwa-brancha` - wrzucenie własnego brancha do zdalnego repozytorium
-Później wchodzicie na githuba, na tego brancha i klikacie create pull request.
+Gdy już macie wprowadzone zmiany które chcecie wprowadzić z własnego brancha do gałęzi develop to:  
+`git pull origin develop` - pobranie zmian wprowadzonych gałęzi develop (zmusi do ewentualnego rozwiązania konfliktów)  
+`git push origin moja-nazwa-brancha` - wrzucenie własnego brancha do zdalnego repozytorium  
+Później wchodzicie na githuba, na tego brancha i klikacie create pull request.  
 ## CI/CD  
 ### Co to jest CI/CD  
 
