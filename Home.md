@@ -15,9 +15,17 @@ _PS. nie uda się Wam nic wrzucić bezpośrednio do gałęzi master i develop, s
   
 ## CI/CD  
 ### Co to jest CI/CD  
-**CI = Contignous Integration** - polega na tym, że zmiany które wprowadzicie w kodzie są automatycznie budowane i wykonywane zostają wszystkie testy jednostkowe (na jakimś zdalnym serwerze). Jeśli zmiany w kodzie które wprowadzicie spowodują, że aplikacja się nie zbuduje lub
+**CI = Contiguous Integration** - polega na tym, że zmiany które wprowadzicie w kodzie są automatycznie budowane i wykonywane zostają wszystkie testy jednostkowe (na jakimś zdalnym serwerze). Jeśli zmiany w kodzie które wprowadzicie spowodują, że aplikacja się nie zbuduje lub jakiś test nie przejdzie - będzie widoczne to tutaj na githubie (znak ❌ zarówno przy branchu na którym build nie przeszedł jak i przy commicie) i w takim przypadku github nie pozwoli wprowadzić zmian do gałęzi develop i master przez pull request.
 
-Wcześniej planowałem użyć **Jenkins'a**, jako że to jest najpopularniejsze darmowe narzędzie, ale wymagałoby ode mnie postawienia go na jakimś serwerze (a takiego nie posiadam). Dlatego z tym repozytorium zintegrowałem narzędzie **Travis**, które dla projektów open-source jest w pełni darmowe.
+**CD = Contiguous Delivery / Contiguous Deployment** - dwie nazwy, różnią się implementacją. Różnica jest taka, że przy Contiguous Delivery po pozytywnym przejściu builda zostanie dostarczona gotowa wersja aplikacji, gotowa do pobrania z chmury (I to jest już w naszym projekcie), a w Contiguous Deployment gotowa wersja aplikacji zostaje automatycznie wdrożona.
+
+### Narzędzie
+Wcześniej planowałem użyć **Jenkins'a**, jako że to jest najpopularniejsze darmowe narzędzie, ale wymagałoby ode mnie postawienia go na jakimś serwerze (a takiego nie posiadam, a płacić nie ma sensu :D). Dlatego z tym repozytorium zintegrowałem narzędzie **Travis**, które dla projektów open-source jest w pełni darmowe.  
+
+## Organizacja pracy
+W firmach często stosuje się metodologię **Scrum**, ale nie sądzę, żeby to był dobry pomysł tutaj, w momencie gdy nie mamy ściśle określonego czasu pracy nad projektem. Wtedy wygląda to tak że dzieli się proces rozwijania aplikacji na tzw. "**sprinty**" - jest to okres czasu ściśle określony, najczęściej trwający od 1 do 4 tygodni (W mojej pracy były 2-tygodniowe sprinty). Każdy sprint ma określone cele, taski które powinny być wykonane w jego czasie. Sprinty planowane są przez osobę na stanowisku **Product Owner**.  
+Proponuję u nas takie podejście że każdy może i trochę będzie takim Product Ownerem. Nie będziemy mieć ściśle określonych ram czasowych, ale proponuję korzystać z **kanban**a (taka tablica z zadaniami, na której widać kto co robi w danym momencie i co jest zaplanowane na najbliższą przyszłość projektu.  
+Dodawanie tasków możliwe jest przez zakładkę **Issues**, a kanban dostępny jest w zakładce **Projects**.
 
 ## Przydatne linki:
 [Kurs Git który polecam, po polsku](https://www.youtube.com/watch?v=D6EI7EbEN4Q&list=PLjHmWifVUNMKIGHmaGPVqSD-L6i1Zw-MH)
