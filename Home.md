@@ -9,17 +9,24 @@ _PS. nie uda się Wam nic wrzucić bezpośrednio (bez pull requesta) do gałęzi
 
 _PS2. Dla ułatwienia ustawiam gałąź develop jako gałąź domyślną, jeśli ściągniecie repozytorium domyślnie będziecie mieć gałąź develop. Także przy tworzeniu pull requesta domyślnie będzie Wam proponować mergowanie do gałęzi develop._  
 
-### Cheat sheet:  
-**Tworzenie gałęzi:**  
+### Cheat sheet:
+  
+**Tworzenie własnej gałęzi z gałęzi develop:**  
 `git checkout develop` - zmiana aktualnej gałęzi na develop  
 `git pull origin develop` - synchronizacja aktualnej gałęzi (w lokalnym repozytorium) z repozytorium zdalnym   
 `git checkout -b "feature/nazwa-nowej-galezi"` - zmiana aktualnej gałęzi na nową gałąź o podanej nazwie, zachowując pliki z gałęzi poprzedniej (tu - develop)   
-  
+
+**Merge'owanie zmian:**  
+Gdy już macie wprowadzone zmiany które chcecie wprowadzić z własnego brancha do gałęzi develop to:
+`git pull origin develop` - pobranie zmian wprowadzonych gałęzi develop (zmusi do ewentualnego rozwiązania konfliktów)
+`git push origin moja-nazwa-brancha` - wrzucenie własnego brancha do zdalnego repozytorium
+Później wchodzicie na githuba, na tego brancha i klikacie create pull request.
 ## CI/CD  
 ### Co to jest CI/CD  
+
 **CI = Contiguous Integration** - polega na tym, że zmiany które wprowadzicie w kodzie są automatycznie budowane i wykonywane zostają wszystkie testy jednostkowe (na jakimś zdalnym serwerze). Jeśli zmiany w kodzie które wprowadzicie spowodują, że aplikacja się nie zbuduje lub jakiś test nie przejdzie - będzie widoczne to tutaj na githubie (znak ❌ zarówno przy branchu na którym build nie przeszedł jak i przy commicie) i w takim przypadku github nie pozwoli wprowadzić zmian do gałęzi develop i master przez pull request.
 
-**CD = Contiguous Delivery / Contiguous Deployment** - dwie nazwy, różnią się implementacją. Różnica jest taka, że przy Contiguous Delivery po pozytywnym przejściu builda zostanie dostarczona gotowa wersja aplikacji, gotowa do pobrania z chmury (I to jest już w naszym projekcie), a w Contiguous Deployment gotowa wersja aplikacji zostaje automatycznie wdrożona.
+**CD = Contiguous Delivery / Contiguous Deployment** - dwie nazwy, różnią się implementacją. Różnica jest taka, że przy Contiguous Delivery po pozytywnym przejściu builda zostanie dostarczona gotowa wersja aplikacji, gotowa do pobrania z chmury (i to jest już w naszym projekcie), a w Contiguous Deployment gotowa wersja aplikacji zostaje automatycznie wdrożona (częste np. w aplikacjach webowch).
 
 ### Narzędzie
 Wcześniej planowałem użyć **Jenkins'a**, jako że to jest najpopularniejsze darmowe narzędzie, ale wymagałoby ode mnie postawienia go na jakimś serwerze (a takiego nie posiadam, a płacić nie ma sensu :D). Dlatego z tym repozytorium zintegrowałem narzędzie **Travis**, które dla projektów open-source jest w pełni darmowe.  
